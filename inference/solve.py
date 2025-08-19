@@ -281,7 +281,7 @@ if __name__ == '__main__':
     parser.add_argument('--SAVE_DIR', type=str, default='solved_programs_hev')
     parser.add_argument('--PROMPT_RANDOM_EXAMPLES', type=str, default='../training/iter5.json')
     parser.add_argument('--BASE_PATH', type=str, default='../training/')
-    parser.add_argument('--PROGRAMS_FILE', type=str, default='datasets/hev.jsonl')
+    parser.add_argument('--PROGRAMS_FILE', type=str, default='../datasets/hev.jsonl')
     parser.add_argument('--model', type=str, default='default')
     parser.add_argument('--temperature', type=float, default=0.7)
     parser.add_argument('--batch_size', type=int, default=32)
