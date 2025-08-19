@@ -47,7 +47,7 @@ VERUS_PATH=path_to_verus_binary
 
 Make sure your model is hosted on localhost with port 30000. We recommend using setting up openai-server in [SGLang](https://github.com/sgl-project/sglang) to host your model.
 
-You can also configure to use exisiting models by setting url path in `run_llm_api.py` files in training and inference folders. No other changes would be required.
+You can also configure to use existing models by setting url path in `run_llm_api.py` files in training and inference folders. No other changes would be required.
 
 ### Training Phase
 
@@ -61,7 +61,7 @@ cd training
 python controller.py
 ```
 
-You can run multiple instances of controller.py in parallel to speed up the training proccess.
+You can run multiple instances of controller.py in parallel to speed up the training process.
 
 This will:
 - Manage training iterations and experiment state
@@ -120,7 +120,7 @@ python rebase.py 0 "solved_programs_hev/program_0.rs" 5
 │   ├── exploit_model.py       # Code for Exploit Model exploitation detection
 │   ├── exploit_prompt.py      # Prompt template for Exploit Model
 │   ├── utils.py               # General utility functions
-│   ├── check_lock_files.py    # Manages experiment locking mechanism incase of failiures
+│   ├── check_lock_files.py    # Manages experiment locking mechanism incase of failures
 │   └── config.yaml            # Training configuration
 │
 ├── inference/               # Inference phase implementation
